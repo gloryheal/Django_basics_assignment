@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Homepage</title>
+</head>
+<body>  
+    <br>
+    <h1 style="color: black; text-align: center; background-color: rgb(214, 199, 179); padding: 10px 20px; border-radius: 15px ;">{{ name }}</h1>
+    <h3 style="padding-left: 30px;">{{ self_intro}}</h3>
+    <hr> 
+    <p>I am currently focusing on</p>
+        <ul style="padding-left: 30px; color: gray; font-size: 16px;">
+            {% for item in current_focus %}
+                <li style="margin-bottom: 5px;">{{ item }}</li>
+            {% endfor %}
+        </ul>    
+    </p>
+    <hr>
+    <br>
+    <div style="text-align: center;">
+        <a href="/education/" style="background-color: gray; color: white; padding:10px 20px 20px 10px; border-radius: 15px; text-align: center;">Learn more about my education</a>
+
+    </div>
+    
+    
+</body>
+</html>

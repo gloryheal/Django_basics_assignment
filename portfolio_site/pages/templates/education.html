@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education page</title>
+</head>
+<body>
+    <h1>Education</h1>
+        <div style="background-color: rgb(217, 217, 208); padding: 15px; border-radius: 10px; margin-bottom: 10px;">
+            {%for education_view in education_view %}
+                <h2>School Name: {{education_view.school_name}}</h2>
+                <p>Graduation Year: {{education_view.graduation_year}}</p>
+                <p>Degree: {{education_view.degree}}</p>
+                <p>Achievements: {{education_view.achievements}}</p>
+            {% endfor %}
+        </div>
+            <br>
+
+    <div style="text-align: center;">
+        <a href="/" style="background-color: gray; color: white; padding:10px 20px 20px 10px; border-radius: 15px; text-align: center;">Go back to my profile</a>
+
+    </div>
+</body>
+</html>
